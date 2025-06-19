@@ -18,7 +18,7 @@ This page describes how to set up the project locally or deploy it to a producti
 ## Local Development
 
 ```bash
-git clone https://github.com/your-username/pharmacovigilance-app.git
+git clone https://github.com/Nidhish-Balasubramanya/AI-Powered-Pharmacovigilance-via-Literature-Monitoring
 cd pharmacovigilance-app
 
 python -m venv venv
