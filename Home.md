@@ -1,4 +1,4 @@
-# - AI-Powered Pharmacovigilance
+# AI-Powered Pharmacovigilance
 
 ## Project Overview
 
@@ -8,7 +8,7 @@ It is built to support pharmacovigilance operations by reducing manual processin
 
 ---
 
-## 💡 Key Features
+## Key Features
 
 * **Literature Upload**: Accepts pharmaceutical documents (PDFs, images, text)
 * **NER Pipeline**: Extracts key medical entities using SciSpacy, BioBERT, and rules
@@ -20,17 +20,17 @@ It is built to support pharmacovigilance operations by reducing manual processin
 
 ---
 
-## 🌐 Live App
+## Live App
 
 You can try the deployed app here:
 [https://pharmacovigilence.com/](https://pharmacovigilence.com)
 
 ---
 
-## 🧱 Tech Stack
+## Tech Stack
 
 * **Backend**: FastAPI, Python 3.10
 * **Frontend**: Streamlit
-* **Model**: Claude Sonnet via AWS Bedrock
+* **Model**: Claude via AWS Bedrock
 * **NLP**: SciSpacy, BioBERT
 * **Infrastructure**: Docker, NGINX, AWS EC2/S3
