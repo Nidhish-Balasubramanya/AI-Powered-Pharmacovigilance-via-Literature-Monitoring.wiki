@@ -1,7 +1,5 @@
 # Usage Guide
 
-This guide describes how users interact with the deployed platform to extract structured AER cases and generate narratives.
-
 ---
 
 ## 1 Case Upload and Extraction
