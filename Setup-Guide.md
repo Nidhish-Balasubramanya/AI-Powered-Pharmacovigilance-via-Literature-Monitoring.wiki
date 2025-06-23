@@ -1,6 +1,6 @@
 # Setup Guide (Dev & Deployment)
 
-This page describes how to set up the project locally or deploy it to a production server.
+
 
 ---
 
