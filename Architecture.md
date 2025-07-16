@@ -27,6 +27,12 @@ pharmacovigilance/
 │   ├── __init__.py
 │   ├── narrative_generator.py
 │   └── prompt_builder.py
+|
+├── case_insights_analysis/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   ├── insights_api.py
+│   └── sample_cases/
 │
 ├── nginx/
 │   ├── certs/
@@ -59,8 +65,9 @@ pharmacovigilance/
 2. **Extract Text** using OCR or plain text parser
 3. **Named Entity Recognition** (SciSpacy + BioBERT)
 4. **Vault JSON Generation** (based on pre-defined schema)
-5. **Narrative Generation** (via Claude Sonnet on AWS Bedrock)
-6. **Serve API/Frontend** to interact with users and fetch/download outputs
+5. **Narrative Generation** (via Claude v2 on AWS Bedrock)
+6. **Insights Analysis** (via Claude v2 on AWS Bedrock)
+7. **Serve API/Frontend** to interact with users and fetch/download outputs
 
 ---
 
